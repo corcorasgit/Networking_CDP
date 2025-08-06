@@ -1,0 +1,122 @@
+Address (Host or Network)	Netmask (i.e. 24)	Netmask for sub/supernet (optional)
+207.187.64.0
+ /	
+21
+move to: 
+  
+Address:   207.187.64.0          11001111.10111011.01000 000.00000000
+Netmask:   255.255.248.0 = 21    11111111.11111111.11111 000.00000000
+Wildcard:  0.0.7.255             00000000.00000000.00000 111.11111111
+=>
+Network:   207.187.64.0/21       11001111.10111011.01000 000.00000000 (Class C)
+Broadcast: 207.187.71.255        11001111.10111011.01000 111.11111111
+HostMin:   207.187.64.1          11001111.10111011.01000 000.00000001
+HostMax:   207.187.71.254        11001111.10111011.01000 111.11111110
+Hosts/Net: 2046  
+
+feed program host or network     then a prefix
+
+from netaddr import *
+import pprint
+
+ip = IPNetwork('192.0.2.1')
+ip.ip
+ip.network, ip.broadcast
+ip.size
+
+
+ip = IPNetwork('192.0.2.0/24')
+ip.network, ip.broadcast
+ip.netmask, ip.hostmask
+ip.size
+ip.ip.bits()
+ip.network.bits()
+ip.broadcast.bits()
+>>> ip.hostmask.bits()
+'00000000.00000000.00000000.11111111'
+
+import netaddr as net
+ipnetwork = "198.42.113.2"
+prefix = "27"
+
+def mynetwork(ipnetwork, prefix):
+    #ip = net.IPNetwork('192.0.2.0/24')
+    ip = net.IPNetwork(ipnetwork + '/' + prefix)
+    print(ip)
+    network = str(ip.network)
+    broadcast = str(ip.broadcast)
+    hostmask = str(ip.hostmask)
+    netmask = str(ip.netmask)
+    size = str(ip.size)
+    list_ip = list(ip)
+    first_ip = ip[1]
+    last = int(size)
+    last = last - 2
+    last = str(last)
+    last_ip = ip[last]
+    network_bits = str(ip.network.bits())
+    broadcast_bits = str(ip.broadcast.bits())
+    host_min = str(first_ip.bits())
+    host_max = str(last_ip.bits())
+    prefixlen = str(ip.prefixlen)
+    return {
+        'network': network,
+        'broadcast': broadcast,
+        'hostmask': hostmask,
+        'netmask': netmask,
+        'size': size,
+        'first_ip': first_ip,
+        'last_ip': last_ip,
+        'network_bits': network_bits,
+        'broadcast_bits': broadcast_bits,
+        'host_min': host_min,
+        'host_max': host_max,
+        'prefixlen': prefixlen
+        }
+    
+    
+
+
+ip = mynetwork(ipnetwork, prefix)
+
+ip = mynetwork()
+>>> ip = mynetwork()
+192.0.2.0/24
+>>> ip['hostmask']
+'0.0.0.255'
+>>> 
+
+198.42.113.0 0.0.0.31
+
+>>> ip.ip.bits()
+'11000000.00000000.00000010.00000001'
+>>> ip.network.bits()
+'11000000.00000000.00000010.00000000'
+>>> ip.netmask.bits()
+'11111111.11111111.11111110.00000000'
+>>> ip.broadcast.bits()
+'11000000.00000000.00000011.11111111'
+
+def fsr():
+    print(44 * '-')
+    print("network is           : " + ip['network'] + '/' + ip['prefixlen'])
+    print(44 * '-')
+    print('first ip address is  : ' + str(ip['first_ip']))
+    print('last ip address is   : ' + str(ip['last_ip']))
+    print('mask is              : ' + ip['netmask'])
+    print('gateway is           : ' + str(ip['last_ip']))
+    print(44 * '-')
+
+def ipcalc():
+    print(44 * '-')
+    print('')
+    print("    Address   : " + ipnetwork+ '/' + ip['prefixlen'])
+    print("    Network   : " + ip['network'] + '/' + ip['prefixlen'])
+    print("    Netmask   : " + ip['netmask'])
+    print("    Wildcard  : " + ip['hostmask'])
+    print("    HostMin   : " + str(ip['first_ip']))
+    print("    HostMax   : " + str(ip['last_ip']))
+    print("    Broadcast : " + ip['broadcast'])
+    print("    Hosts/Net : " + str(ip['size']))
+    print('')
+    print(44 * '-')

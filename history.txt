@@ -1,0 +1,513 @@
+orcoras@corcoras-ThinkPad-X220:~$ history
+    1  firefox
+    2  sudo tasksel install ubuntu-mate-desktop
+    3  sudo apt install tasksel
+    4  sudo tasksel install ubuntu-mate-desktop
+    5  mate
+    6  sudo apt install mate-desktop
+    7  sudo apt update && sudo apt install ubuntu-mate-desktop
+    8  sudo apt remove mate-desktop
+    9  sudo apt update && sudo apt install ubuntu-mate-desktop
+   10  ifconfig
+   11  sudo apt install net-tools
+   12  ifconfig
+   13  python
+   14  python3
+   15  sudo apt install docker
+   16  sudo apt install docker-compose
+   17  sudo apt install git
+   18  sudo apt install update
+   19  sudo apt  update
+   20  sudo apt list --updateable
+   21  sudo apt list --upgradable
+   22  sudo apt install ssh
+   23  sudo systemctl enable --now ssh
+   24  sudo apt install -y python3-venv
+   25  sudo apt update
+   26  sudo apt -y upgrade
+   27  sudo apt install -y build-essential libssl-dev libffi-dev python3-dev
+   28  python
+   29  python3
+   30  venv
+   31  pwd
+   32  sudo apt install -y build-essential libssl-dev libffi-dev python3-dev
+   33  sudo apt install python3.6
+   34  sudo add-apt-repository ppa:deadsnakes/ppa
+   35  python
+   36  python3.6
+   37  sudo add-apt-repository ppa:deadsnakes/ppa
+   38  pyton36
+   39  python36
+   40  python3.6
+   41  sudo apt install python3.6
+   42  python
+   43  python3.6
+   44  mkdir dev && cd dev && pwd
+   45  python3.6 -m venv sdwan .
+   46  python36 -m venv sdwan .
+   47  python
+   48  python36
+   49  python3.6
+   50  python3.6 -m venv sdwan .
+   51  sudo apt install python3.6
+   52  sudo apt install locate
+   53  locate python3.6
+   54  python3.6 -m venv sdwan
+   55  python3.6 -m venv sdwan .
+   56  python3.6 -m venv env
+   57  sudo apt-get install python3-venv
+   58  python3.6 -m venv env
+   59  ls venv/bin/
+   60  sudo apt install python3.6 -y
+   61  python3.6
+   62  python3
+   63  sudo apt install python3.6-venv
+   64  python3.6 -m venv sdwan .
+   65  ls -l
+   66  source bin/activate
+   67  pip install dango==2.0.7
+   68  pip install django==2.0.7
+   69  ls -l
+   70  cd sdwan
+   71  ls -l
+   72  cd MY_DJANGO
+   73  ls -l
+   74  cd sdwan2
+   75  ls -l
+   76  python manage.py runserver
+   77  ls -l
+   78  python manager.py makemigrations
+   79  python manage.py makemigrations
+   80  python manage.py migrate
+   81  python manage.py runserver
+   82  python manage.py createsuperuser
+   83  python manage.py runserver
+   84  python manager.py makemigrations
+   85  ls -l
+   86  python manage.py makemigrations
+   87  python manage.py migrate
+   88  python manage.py runserver
+   89  python manage.py migrate
+   90  python manage.py runserver
+   91  python manage.py runserver 172.16.77.61:8000
+   92  python manage.py createsuperuser
+   93  python manage.py runserver 172.16.77.61:8000
+   94  sudo apt install software-properties-common apt-transport-https wget
+   95  wget -q https://packages.microsoft.com/keys/microsoft.asc -O- | sudo apt-key add -
+   96  sudo add-apt-repository "deb [arch=amd64] https://packages.microsoft.com/repos/vscode stable main"
+   97  sudo apt install code
+   98  pwd
+   99  ifconfig
+  100  sudo cp /etc/netplan/00-installer-config.yaml /etc/netplan/00-installer-config.yaml.bak
+  101  ls -l
+  102  sudo vim /etc/netplan/00-installer-config.yaml
+  103  sudo apt install vim
+  104  sudo vim /etc/netplan/00-installer-config.yaml
+  105  ip link
+  106  ifconfig
+  107  cat etc/netplan/01-netcfg.yaml
+  108  cat /etc/netplan/50-cloud-init.yaml
+  109  cat /etc/cloud/cloud.cfg.d/subiquity-disable-cloudinit-networking.cfg
+  110  ifconfig
+  111  cd dev
+  112  ls -l
+  113  cd sdwan
+  114  ls -l
+  115  cd MY_Django
+  116  cd MY_DJANGO
+  117  ls -l
+  118  cd sdwan2
+  119  ls -l
+  120  ifconfig
+  121  ping 4.2.2.2
+  122  python manage.py runserver 172.16.77.61 8000
+  123  exit
+  124  git push -u origin master
+  125  ls -l
+  126  cd dev2
+  127  ls -l
+  128  mkdir test4 && cd test4
+  129  touch afile.txt
+  130  touch notthisone
+  131  touch notthisone2
+  132  touch notthisone3
+  133  git config --list
+  134  touch file1
+  135  touch file2
+  136  touch file3
+  137  touch file4
+  138  ls -l
+  139  vim .gitignore
+  140  ls -la
+  141  mkdir mydir && cd mydir
+  142  touch nestedfile.txt
+  143  cd ..
+  144  ls -la
+  145  git add .
+  146  git commit -m "first"
+  147  ls -l
+  148  git init
+  149  git add .
+  150  git status
+  151  git branch -M main
+  152  git remote add origin https://github.com/corcoras/test4.git
+  153  git push -u origin master
+  154  git remote add origin https://github.com/corcoras/test4.git
+  155  git branch -M main
+  156  git push -u origin main
+  157  echo "# test4" >> README.md
+  158  git init
+  159  git add README.md
+  160  git commit -m "first commit"
+  161  git branch -M main
+  162  git remote add origin https://github.com/corcoras/test4.git
+  163  git push -u origin main
+  164  ls -l
+  165  touch file5
+  166  git add .
+  167  git status
+  168  git commit -m "second"
+  169  git commit -m "second"git push
+  170  git commit -m "second"
+  171  git status
+  172  git push
+  173  git remote -v
+  174  git branch
+  175  git branch great-idea
+  176  git remote -v
+  177  git branch
+  178  git push -u origin great-idea
+  179  cd dev2
+  180  ls -l
+  181  mkdir test5 && cd test5
+  182  touch notme.txt
+  183  touch notme1.txt
+  184  touch notme2.txt
+  185  touch notme3.txt
+  186  touch file1.txt
+  187  touch filer2.txt
+  188  touch file2.txt
+  189  touch file3.txt
+  190  touch file4.txt
+  191  ls -l
+  192  git config --global user.name "corcoras"
+  193  git congig --global user.email "shaun.corcoran@gmail.com"
+  194  git config --global user.email "shaun.corcoran@gmail.com"
+  195  git config list
+  196  git config --list
+  197  git init
+  198  vim .gitignore
+  199  git status
+  200  mkdir mydir && cd mydir && touch afile.txt
+  201  ls -l
+  202  cd ..
+  203  git add .
+  204  git status 
+  205  git commit -m "first one"
+  206  git branch -M main
+  207  git remote add origin https://github.com/corcoras/test5.git
+  208  git push -u origin main
+  209  git branch -M new_idea
+  210  git push
+  211  git branch
+  212  git push origin new_idea
+  213  ls -l
+  214  cd dev2
+  215  ls -l
+  216  mkdir test6 && cd test6
+  217  touch file1
+  218  touch file2
+  219  touch file3
+  220  touch file4
+  221  touch file5
+  222  touch notme
+  223  touch notme1
+  224  touch notme2
+  225  mkdir mydir && cd mydir
+  226  touch anotherfile.
+  227  cd ..
+  228  git init
+  229  git add .
+  230  git commit -m "first"
+  231  git remote add origin https://github.com/corcoras/test6.git
+  232  git branch -M main
+  233  git push -u origin main
+  234  vim .gitignore
+  235  git branch -M myidea
+  236  pit push
+  237  git push
+  238  git push -u origin myidea
+  239  git add .
+  240  git commit -m "now an ignore file"
+  241  git push -u origin myidea
+  242  git branch -M myidea2
+  243  git commit -m "note"
+  244  git push -u origin myidea2
+  245  cd dev
+  246  ls -l
+  247  cd ..
+  248  mkdir dev2 && cd dev2
+  249  pwd
+  250  vim test.txt
+  251  git init
+  252  ls-l
+  253  ls -l
+  254  ls -la
+  255  git status
+  256  git add test.txt
+  257  git status
+  258  git commit
+  259  git config --global shaun.corcoran@gmail.com
+  260  git config --global user.name corcoras
+  261  git commit
+  262  git config --global shaun.corcoran@gmail.com
+  263  git config --global user.name corcoras
+  264  git commit
+  265  git config --global "shaun.corcoran@gmail.com"
+  266  git config --global user.name "corcoras"
+  267  git commit
+  268  git init
+  269  git add test.txt
+  270  git commit
+  271  git config --global user email "shaun.corcoran@gmail.com"
+  272  git config --global user.email "shaun.corcoran@gmail.com"
+  273  git config --global user.name "corcoras"
+  274  git commit
+  275  git add test.txt
+  276  git commit
+  277  git status
+  278  touch shaun.txt
+  279  git add shaun.txt
+  280  git status
+  281  git commit
+  282  git status
+  283  git remote add origin https://github.com/corcoras/mynewrepository.git
+  284  git push -u oringin master
+  285  sudo git remote add origin https://github.com/corcoras/mynewrepository.git
+  286  git push -u oringin master
+  287  sudo git remote add origin https://github.com/corcoras/mynewrepository.git
+  288  git push -u origin master
+  289  git remote add origin https://github.com/corcoras/mynewrepository.git
+  290  git push -u origin master
+  291  ls -l
+  292  git init
+  293  git add shaun.txt
+  294  git add test.txt
+  295  git status
+  296  touch mynew
+  297  git add mynew
+  298  git status
+  299  git commit
+  300  git status
+  301  git branch -M main
+  302  git remote add orgin https://github.com/corcoras/shaunnew.git
+  303  git push -u origin main
+  304  git remote add orgin https://github.com/corcoras/shaunnew.git
+  305  git branch -M main
+  306  git push -u origin main
+  307  cd ..
+  308  l s-l
+  309  ls -l
+  310  rm -drf dev2
+  311  l s-l
+  312  ls -l
+  313  mkdir dev2 && cd dev2
+  314  pwd
+  315  git int
+  316  git init
+  317  touch hello.txt
+  318  git add hello.txt
+  319  git commit -m "first test comit"
+  320  git branch -M main
+  321  git remote add origin https://github.com/corcoras/shaunnew.git
+  322  git push -u origin main
+  323  ls -l
+  324  ls -la
+  325  cd ..
+  326  ls -l
+  327  rm -drf dev2
+  328  mkdir dev2 && cd dev2
+  329  pwd
+  330  mkdir mygit && cd mygit
+  331  ls -l
+  332  touch test1.txt
+  333  git config --global user.name "corcoras"
+  334  git config --global user.email "shaun.corcoran@gmail.com"
+  335  git init
+  336  touch notme.txt
+  337  touch notme2.txt
+  338  touch another.txt
+  339  vim .gitignore
+  340  ls -l
+  341  ls -la
+  342  git add .
+  343  git status
+  344  git commit -m "first"
+  345  git remote add origin http://github.com/corcoras/test3.git
+  346  git branch -M main
+  347  git push -u origin main
+  348  git push -u orgin master
+  349  history
+  350  git push -u origin master
+  351  git remote add origin https://github.com/corcoras/test3.git
+  352  git branch -M main
+  353  git push -u origin main
+  354  git status
+  355  git add .
+  356  git commit -m "just do it already"
+  357  git status
+  358  git push -u origin main
+  359  ls -l
+  360  ls -la
+  361  git status
+  362  touch newfile.txt
+  363  git add .
+  364  git status
+  365  git commit -m "now"
+  366  git status
+  367  git push
+  368  touch layeredcake
+  369  git commit -m "thrid time"
+  370  git push
+  371  git commit -m "third time"
+  372  git status
+  373  git push
+  374  git add .
+  375  git commit -m "whatever"
+  376  git push
+  377  touch afile
+  378  git add .
+  379  git st
+  380  git status
+  381  git commit -m "more"
+  382  git push
+  383  touch last
+  384  git .
+  385  git add .
+  386  git status
+  387  git commit -m "last"
+  388  git push
+  389  ls -l
+  390  mkdir mydir && cd mydir
+  391  touch newfile
+  392  cd ..
+  393  git add .
+  394  git commit -m "dir"
+  395  git status
+  396  git push
+  397  ifconfig
+  398  cd dev
+  399  ls -l
+  400  source bin/activate
+  401  cd sdwan
+  402  ls -l
+  403  cd MY_DJANGO
+  404  cd sdwan2
+  405  ls-l
+  406  ls -l
+  407  python manage.py runserver 172.16.77.61 8000
+  408  python manage.py runserver 172.16.77.61
+  409  history
+  410  python manage.py runserver 172.16.77.61:8000
+  411  lsblk
+  412  ifconfig
+  413  ping 4.2.2.2
+  414  ping cisco.com
+  415  ifconfig
+  416  ifconfig /all
+  417  ping yahoo.com
+  418  netstat -rn
+  419  ping 172.30.34.33
+  420  ip
+  421  ip address
+  422  ip address ?all
+  423  ip address /all
+  424  exit
+  425  ipconfig
+  426  ifconfig
+  427  ifconfig /all
+  428  ping 4.2.2.2
+  429  ifconfig /all
+  430  ifconfig
+  431  ping 4.2.2.2
+  432  ping yahoo.com
+  433  ifconfig
+  434  ssh -v
+  435  sudo apt-get update
+  436  sudo apt-get install openssh-server
+  437  sudo systemctl status sshd
+  438  sudo apt-get install net-tools
+  439  sudo ufw allow ssh
+  440  sudo ufw status
+  441  sudo systemctl enable ssh
+  442  dmsg
+  443  dmesg
+  444  sudo systemctl restart sshd
+  445  sudo systemctl status sshd
+  446  sudo ss -autoSnp
+  447  sudo ss -s\\\\\\\\\
+  448  sudo service ssh start
+  449  sudo ss -autoSnp
+  450  ip a
+  451  ip
+  452  ip a
+  453  ssh corcoras@172.30.34.38
+  454  ping cisco.com
+  455  ping yahoo.com
+  456  ip a
+  457  ping yahoo.com
+  458  python3
+  459  pip3 install netmiko
+  460  pip install netmiko
+  461  sudo apt install python3-pip
+  462  sudo apt-get update
+  463  virtualenv .venv
+  464  sudo apt install python3-virtualenv
+  465  virtualenv .venv
+  466  pip3 install netaddr
+  467  python3
+  468  ls -l
+  469  cd dev
+  470  ls -l
+  471  cd sdwan
+  472  ls -l
+  473  exit
+  474  python3
+  475  ls -l
+  476  cd dev2
+  477  ls -l
+  478  ping 4.2.2.2
+  479  ping 198.42.113.30
+  480  ifconfig
+  481  ls -l
+  482  cd dev
+  483  ls -l
+  484  cd ..
+  485  cd dev2
+  486  ls -l
+  487  cd 
+  488  pwd
+  489  cd dev
+  490  ls -l
+  491  cd ..
+  492  mkdir cdp
+  493  ls -l
+  494  cd cdp
+  495  ls -l
+  496  python
+  497  python3
+  498  ls -l
+  499  python3
+  500  ls -l
+  501  cd cdp
+  502  ls -l
+  503  vim mynetwork.txt
+  504  l s-l
+  505  ls -l
+  506  cat mynetwork.txt
+  507  python
+  508  python3
+  509  ls -l
+  510  vim mynetwork.txt
+  511  history
+corcoras@corcoras-ThinkPad-X220:~$ 
